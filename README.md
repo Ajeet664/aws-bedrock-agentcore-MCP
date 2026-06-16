@@ -262,7 +262,7 @@ aws cloudformation create-stack \
   --template-body file://email_ingestion_stack.yaml \
   --capabilities CAPABILITY_NAMED_IAM \
   --parameters \
-    ParameterKey=EmailDomain,ParameterValue=cloudageglobal.com \
+    ParameterKey=EmailDomain,ParameterValue=sample.com \
     ParameterKey=EmailRecipient,ParameterValue=contracts \
     ParameterKey=McpEndpoint,ParameterValue=http://aeaac719310e342aab2f3af4b86ec8ab-1681737310.eu-north-1.elb.amazonaws.com:8000/mcp \
     ParameterKey=McpApiKey,ParameterValue=contract-analyzer-2024-secure-key \
@@ -549,7 +549,7 @@ Each layer can be deployed independently or together.
 - **MCP Framework**: FastMCP (HTTP-based, stateless)
 - **Container Registry**: ECR (legal-doc-analyzer)
 - **Kubernetes**: Amazon EKS (bedrock-agentcore namespace)
-- **Email Domain**: cloudageglobal.com
+- **Email Domain**: sample.com
 - **Email Address**: ajit.yadav664@gmail.com
 - **Web UI**: http://contract-analyzer-ui-715840489033.s3-website.eu-north-1.amazonaws.com
 - **MCP Endpoint**: http://aeaac719310e342aab2f3af4b86ec8ab-1681737310.eu-north-1.elb.amazonaws.com:8000/mcp

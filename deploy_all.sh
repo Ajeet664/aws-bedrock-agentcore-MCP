@@ -263,7 +263,7 @@ if [ "${ENABLE_EMAIL_INGESTION}" = "true" ]; then
     echo -e "${BLUE}[9/9] Deploying email ingestion stack...${NC}"
 
     # Configuration — override these via environment variables
-    EMAIL_DOMAIN="${EMAIL_DOMAIN:-cloudageglobal.com}"
+    EMAIL_DOMAIN="${EMAIL_DOMAIN:-sample.com}"
     EMAIL_RECIPIENT="${EMAIL_RECIPIENT:-contracts}"
     EMAIL_REPLY_FROM="${EMAIL_REPLY_FROM:-contracts@${EMAIL_DOMAIN}}"
     MCP_API_KEY="${MCP_API_KEY:-contract-analyzer-2024-secure-key}"

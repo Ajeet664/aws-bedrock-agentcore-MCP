@@ -10,7 +10,7 @@ Parameters:
 
   EmailDomain:
     Type: String
-    Default: cloudageglobal.com
+    Default: sample.com
     Description: Domain for receiving contract emails (must have MX records pointing to SES)
 
   EmailRecipient:

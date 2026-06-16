@@ -43,7 +43,7 @@ Three-layer design, each deployable independently:
 - Model: eu.amazon.nova-pro-v1:0 (Nova Pro via EU inference profile)
 - Service port: 8000
 - DynamoDB table: contract-risk-analyses
-- Email domain: cloudageglobal.com
+- Email domain: sample.com
 - Email address: ajit.yadav664@gmail.com
 - MCP LB endpoint: http://aeaac719310e342aab2f3af4b86ec8ab-1681737310.eu-north-1.elb.amazonaws.com:8000/mcp
 - Web UI: http://contract-analyzer-ui-715840489033.s3-website.eu-north-1.amazonaws.com

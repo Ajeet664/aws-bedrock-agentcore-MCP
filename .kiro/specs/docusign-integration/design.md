@@ -71,7 +71,7 @@ graph TB
     subgraph "External (parameterized references)"
         DDB[(DynamoDB<br/>contract-risk-analyses)]
         MCP[MCP Server<br/>EKS Load Balancer]
-        SES[SES<br/>cloudageglobal.com]
+        SES[SES<br/>sample.com]
     end
     
     subgraph "External (DocuSign)"

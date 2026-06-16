@@ -11,7 +11,7 @@ Description: >
 Parameters:
   EmailDomain:
     Type: String
-    Default: cloudageglobal.com
+    Default: sample.com
     AllowedPattern: '.+\..+'
     ConstraintDescription: Domain must contain at least one period (e.g., example.com)
     Description: The domain for receiving emails (must be verified in SES)

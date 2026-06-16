@@ -47,7 +47,7 @@ aws cloudformation create-stack \
   --template-body file://email_ingestion_stack.yaml \
   --capabilities CAPABILITY_NAMED_IAM \
   --parameters \
-    ParameterKey=EmailDomain,ParameterValue=cloudageglobal.com \
+    ParameterKey=EmailDomain,ParameterValue=sample.com \
     ParameterKey=EmailRecipient,ParameterValue=contracts \
     ParameterKey=ReplyFromAddress,ParameterValue=ajit.yadav664@gmail.com \
     ParameterKey=CreateSESIdentity,ParameterValue=false \

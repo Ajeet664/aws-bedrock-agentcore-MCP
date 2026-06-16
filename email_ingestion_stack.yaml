@@ -28,7 +28,7 @@ Parameters:
 
   ReplyFromAddress:
     Type: String
-    Default: contracts@cloudageglobal.com
+    Default: ajit.yadav664@gmail.com
     Description: The email address used as the From address in reply emails
 
   CreateSESIdentity:

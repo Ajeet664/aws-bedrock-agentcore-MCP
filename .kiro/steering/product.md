@@ -44,7 +44,7 @@ Three-layer design, each deployable independently:
 - Service port: 8000
 - DynamoDB table: contract-risk-analyses
 - Email domain: cloudageglobal.com
-- Email address: contracts@cloudageglobal.com
+- Email address: ajit.yadav664@gmail.com
 - MCP LB endpoint: http://aeaac719310e342aab2f3af4b86ec8ab-1681737310.eu-north-1.elb.amazonaws.com:8000/mcp
 - Web UI: http://contract-analyzer-ui-715840489033.s3-website.eu-north-1.amazonaws.com
 - SES sandbox mode (recipients must be verified)

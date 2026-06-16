@@ -20,7 +20,7 @@ Parameters:
 
   ReplyFromAddress:
     Type: String
-    Default: contracts@cloudageglobal.com
+    Default: ajit.yadav664@gmail.com
     Description: Email address to send risk reports from (must be verified in SES)
 
   Environment:

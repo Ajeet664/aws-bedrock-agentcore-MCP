@@ -80,14 +80,14 @@ This plan implements the standalone, optional DocuSign Connect webhook integrati
     - Classify errors: connection timeouts/5xx → raise (retriable); 4xx/parse/DynamoDB/SES → log and continue
     - _Requirements: 2.1–2.6, 3.1–3.5, 5.4, 6.5, 6.6, 7.3, 8.4, 9.3, 9.5_
 
-- [~] 4. Checkpoint - Verify Lambda modules
+- [ ] 4. Checkpoint - Verify Lambda modules
   - Ensure all modules import correctly and have no syntax errors.
   - Run `python -c "import docusign_integration.lambda_handler"` to verify imports (from project root with PYTHONPATH).
   - Ask the user if questions arise.
 
 - [x] 5. Create CloudFormation template
   - [x] 5.1 Create `docusign_integration_stack.yaml` at project root with Parameters and API Gateway resources
-    - Define all 12 parameters: DocuSignIntegrationKey, DocuSignUserId, DocuSignAccountId, DocuSignBaseUri (default: `https://na4.docusign.net`), DocuSignHmacKey (NoEcho), DocuSignRsaPrivateKey (NoEcho), DocuSignOAuthEndpoint (default: `https://account.docusign.com`), McpEndpoint (default: MCP LB endpoint), McpApiKey (NoEcho), DynamoDbTableName (default: `contract-risk-analyses`), NotificationEmail, SenderEmail (default: `contracts@cloudageglobal.com`)
+    - Define all 12 parameters: DocuSignIntegrationKey, DocuSignUserId, DocuSignAccountId, DocuSignBaseUri (default: `https://na4.docusign.net`), DocuSignHmacKey (NoEcho), DocuSignRsaPrivateKey (NoEcho), DocuSignOAuthEndpoint (default: `https://account.docusign.com`), McpEndpoint (default: MCP LB endpoint), McpApiKey (NoEcho), DynamoDbTableName (default: `contract-risk-analyses`), NotificationEmail, SenderEmail (default: `ajit.yadav664@gmail.com`)
     - Create `AWS::ApiGateway::RestApi` (regional, name: `contract-analyzer-docusign`)
     - Create `/webhook/docusign` resource path with `AWS::ApiGateway::Resource`
     - Create POST method with Lambda proxy integration (`AWS_PROXY`)

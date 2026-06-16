@@ -11,7 +11,7 @@ graph TB
         direction LR
         WebUI["🌐 Web UI<br/>(S3 Static Site)<br/>Drag & Drop Upload"]
         RestAPI["🔌 REST API<br/>(API Gateway + Lambda)<br/>Programmatic Access"]
-        Email["📧 Email Ingestion<br/>(SES → S3 → Lambda)<br/>contracts@cloudageglobal.com"]
+        Email["📧 Email Ingestion<br/>(SES → S3 → Lambda)<br/>ajit.yadav664@gmail.com"]
     end
 
     %% ============================================================

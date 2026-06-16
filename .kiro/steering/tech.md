@@ -49,7 +49,7 @@ aws cloudformation create-stack \
   --parameters \
     ParameterKey=EmailDomain,ParameterValue=cloudageglobal.com \
     ParameterKey=EmailRecipient,ParameterValue=contracts \
-    ParameterKey=ReplyFromAddress,ParameterValue=contracts@cloudageglobal.com \
+    ParameterKey=ReplyFromAddress,ParameterValue=ajit.yadav664@gmail.com \
     ParameterKey=CreateSESIdentity,ParameterValue=false \
   --region eu-north-1
 

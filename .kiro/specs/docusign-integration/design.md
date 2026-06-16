@@ -109,7 +109,7 @@ graph TB
 | `McpApiKey` | String | Yes | — | MCP server API key |
 | `DynamoDbTableName` | String | No | `contract-risk-analyses` | DynamoDB table name |
 | `NotificationEmail` | String | No | — | Email for risk notifications |
-| `SenderEmail` | String | No | `contracts@cloudageglobal.com` | SES sender address |
+| `SenderEmail` | String | No | `ajit.yadav664@gmail.com` | SES sender address |
 
 **Resources provisioned:**
 - `AWS::ApiGateway::RestApi` + Resource + Method + Deployment + Stage

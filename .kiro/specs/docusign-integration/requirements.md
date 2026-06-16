@@ -130,7 +130,7 @@ This feature integrates DocuSign Connect webhooks into the Contract Risk Analyze
 4. IF the SES send operation fails, THEN THE Webhook_Lambda SHALL log the error and continue without raising an exception (notification failure is non-fatal)
 5. THE Webhook_Lambda IAM role SHALL have `ses:SendEmail` permission scoped to the verified domain identity ARN in the deployment region
 6. THE Notification_Recipient SHALL be passed to the Webhook_Lambda as an environment variable sourced from a CloudFormation parameter named `NotificationEmail`
-7. THE sender address SHALL be passed to the Webhook_Lambda as an environment variable sourced from a CloudFormation parameter named `SenderEmail` with a default value of `contracts@cloudageglobal.com`
+7. THE sender address SHALL be passed to the Webhook_Lambda as an environment variable sourced from a CloudFormation parameter named `SenderEmail` with a default value of `ajit.yadav664@gmail.com`
 
 ### Requirement 9: Error Handling and Retry Configuration
 
@@ -166,7 +166,7 @@ This feature integrates DocuSign Connect webhooks into the Contract Risk Analyze
 #### Acceptance Criteria
 
 1. THE DocuSign_Integration_Stack SHALL be defined in a standalone template file named `docusign_integration_stack.yaml` at the project root, separate from all other existing CloudFormation templates
-2. THE DocuSign_Integration_Stack SHALL accept the following parameters: `DocuSignIntegrationKey` (String), `DocuSignUserId` (String), `DocuSignAccountId` (String), `DocuSignBaseUri` (String, default: `https://na4.docusign.net`), `DocuSignHmacKey` (String, NoEcho), `DocuSignRsaPrivateKey` (String, NoEcho), `McpEndpoint` (String, default: MCP LB endpoint), `McpApiKey` (String, NoEcho), `DynamoDbTableName` (String, default: `contract-risk-analyses`), `NotificationEmail` (String), `SenderEmail` (String, default: `contracts@cloudageglobal.com`)
+2. THE DocuSign_Integration_Stack SHALL accept the following parameters: `DocuSignIntegrationKey` (String), `DocuSignUserId` (String), `DocuSignAccountId` (String), `DocuSignBaseUri` (String, default: `https://na4.docusign.net`), `DocuSignHmacKey` (String, NoEcho), `DocuSignRsaPrivateKey` (String, NoEcho), `McpEndpoint` (String, default: MCP LB endpoint), `McpApiKey` (String, NoEcho), `DynamoDbTableName` (String, default: `contract-risk-analyses`), `NotificationEmail` (String), `SenderEmail` (String, default: `ajit.yadav664@gmail.com`)
 3. THE DocuSign_Integration_Stack SHALL provision all resources self-contained within the template, including API Gateway, Webhook_Lambda, IAM role, SQS dead-letter queue, and CloudWatch log group, without referencing or importing outputs from any other CloudFormation stack
 4. THE DocuSign_Integration_Stack SHALL output the webhook URL, Lambda function ARN, and dead-letter queue URL as stack outputs
 5. WHEN the stack is updated with new DocuSign credential parameter values, THE DocuSign_Integration_Stack SHALL update the Webhook_Lambda environment variables to use the new values without requiring redeployment of any other stack

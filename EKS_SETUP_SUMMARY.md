@@ -112,7 +112,7 @@ This document summarizes the Docker and Kubernetes infrastructure created to ena
 - **EKS Cluster**: `bedrock-agentcore-cluster`
 - **MCP LB Endpoint**: `http://aeaac719310e342aab2f3af4b86ec8ab-1681737310.eu-north-1.elb.amazonaws.com:8000/mcp`
 - **Web UI**: `http://contract-analyzer-ui-715840489033.s3-website.eu-north-1.amazonaws.com`
-- **Email Domain**: `cloudageglobal.com` (contracts@cloudageglobal.com)
+- **Email Domain**: `cloudageglobal.com` (ajit.yadav664@gmail.com)
 - **Email Bucket**: `contract-analyzer-emails-715840489033-eu-north-1`
 - **DynamoDB Table**: `contract-risk-analyses`
 

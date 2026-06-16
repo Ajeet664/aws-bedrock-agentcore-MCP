@@ -37,7 +37,7 @@ MCP_ENDPOINT = os.environ.get(
 )
 MCP_API_KEY = os.environ.get("MCP_API_KEY", "contract-analyzer-2024-secure-key")
 S3_BUCKET = os.environ.get("EMAIL_BUCKET", "contract-analyzer-emails-715840489033-eu-north-1")
-REPLY_FROM = os.environ.get("REPLY_FROM", "contracts@cloudageglobal.com")
+REPLY_FROM = os.environ.get("REPLY_FROM", "ajit.yadav664@gmail.com")
 AWS_REGION = os.environ.get("AWS_REGION", "eu-north-1")
 
 s3_client = boto3.client("s3", region_name=AWS_REGION)

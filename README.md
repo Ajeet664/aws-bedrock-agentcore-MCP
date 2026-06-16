@@ -550,7 +550,7 @@ Each layer can be deployed independently or together.
 - **Container Registry**: ECR (legal-doc-analyzer)
 - **Kubernetes**: Amazon EKS (bedrock-agentcore namespace)
 - **Email Domain**: cloudageglobal.com
-- **Email Address**: contracts@cloudageglobal.com
+- **Email Address**: ajit.yadav664@gmail.com
 - **Web UI**: http://contract-analyzer-ui-715840489033.s3-website.eu-north-1.amazonaws.com
 - **MCP Endpoint**: http://aeaac719310e342aab2f3af4b86ec8ab-1681737310.eu-north-1.elb.amazonaws.com:8000/mcp
 - **SES Status**: Sandbox mode (recipients must be verified before receiving replies)
